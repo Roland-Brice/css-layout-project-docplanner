@@ -1,0 +1,312 @@
+/* Reset and General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: #747474;
+    line-height: 1.7;
+    background: white;
+}
+
+.container {
+    width: 1010px;
+    margin: 0 auto;
+}
+
+.clear {
+    clear: both;
+}
+
+/* Helper Classes */
+.float-left { float: left; }
+.float-right { float: right; }
+.text-center { text-align: center; }
+.py-80 { padding: 80px 0; }
+.bg-mint { background-color: #e5f7f5; }
+
+.col-6 { width: 48%; } 
+
+/* Header */
+.header {
+    background: white;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+.logo img {
+    height: 33px;
+    float: left;
+}
+
+.main-nav {
+    float: right;
+}
+
+.main-nav ul {
+    list-style: none;
+}
+
+.main-nav ul li {
+    display: inline-block;
+    margin-left: 20px;
+}
+
+.main-nav ul li a {
+    text-decoration: none;
+    color: #ababab;
+    font-size: 15px;
+    font-weight: 400;
+    transition: color 0.3s;
+}
+
+.main-nav ul li a.active, 
+.main-nav ul li a:hover {
+    color: #00b39b;
+}
+
+/* Hero Section */
+.hero-section {
+    padding: 30px 0;
+    margin-top: 50px;
+}
+
+.hero-icon {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.hero-icon img {
+    width: 38px;
+}
+
+.hero-title {
+    text-align: center;
+    color: #00b39b;
+    font-weight: 300;
+    font-size: 34px;
+    margin-bottom: 50px;
+}
+
+.hero-description p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    padding: 0 15px;
+    color: #747474;
+}
+
+/* Services Section */
+.services-section {
+    margin-top: 60px;
+    text-align: center; /* helps with inline-block alignment */
+}
+
+.service-card {
+    width: 310px;
+    min-height: 345px;
+    display: inline-block;
+    vertical-align: top;
+    margin: 0 10px;
+    padding: 30px;
+    border-radius: 10px;
+    color: white;
+    text-align: left;
+}
+
+.service-card h2 {
+    font-size: 26px;
+    font-weight: 400;
+    margin: 15px 0;
+}
+
+.service-card p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.service-card img {
+    width: 35px;
+}
+
+.patients-card { background-color: #00ccb1; }
+.doctors-card { background-color: #3d83df; }
+.clinics-card { background-color: #1b2734; }
+
+.service-card select {
+    background: transparent;
+    border: none;
+    color: white;
+    font-size: 14px;
+    border-bottom: 1px solid white;
+    cursor: pointer;
+    width: 150px;
+}
+
+/* Stats Section */
+.stats-section {
+    margin-top: 80px;
+}
+
+.stats-text {
+    width: 45%;
+}
+
+.stats-text h2 {
+    color: #00b39b;
+    font-size: 30px;
+    font-weight: 300;
+    margin-bottom: 20px;
+}
+
+.stats-grid {
+    width: 50%;
+}
+
+.stat-card {
+    width: 220px;
+    background: white;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.stat-card h3 {
+    color: #00b39b;
+    font-size: 30 px;
+    margin-top: 10px;
+}
+
+.stat-card p {
+    font-size: 14px;
+}
+
+.stat-card img {
+    height: 40px;
+    margin-bottom: 15px;
+}
+
+/* Global Presence */
+.partner-logos {
+    margin-top: 40px;
+}
+
+.partner-logos img {
+    height: 25px;
+    margin: 20px;
+    opacity: 0.3;
+    transition: opacity 0.3s;
+}
+
+.partner-logos img:hover {
+    opacity: 1;
+}
+
+/* Offices Section */
+.offices-section {
+    text-align: center;
+}
+
+.section-title {
+    color: #00b39b;
+    font-size: 30px;
+    font-weight: 300;
+    margin-bottom: 20px;
+}
+
+.section-subtitle {
+    font-size: 16px;
+    max-width: 800px;
+    margin: 0 auto;
+    color: #747474;
+}
+
+.mb-60 {
+    margin-bottom: 60px;
+}
+
+.office-grid {
+    text-align: left; /* reset for cards */
+}
+
+.office-card {
+    width: 310px;
+    margin: 10px;
+    display: inline-block;
+    vertical-align: top;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 1px 15px rgba(0,0,0,0.1);
+}
+
+.office-card img {
+    width: 100%;
+    display: block;
+}
+
+.office-info {
+    padding: 20px;
+}
+
+.city-name {
+    font-size: 18px;
+    color: #747474;
+    font-weight: 400;
+}
+
+.btn-small {
+    background: #3d83df;
+    color: white;
+    text-decoration: none;
+    font-size: 10px;
+    padding: 8px 15px;
+    border-radius: 4px;
+    font-weight: 700;
+}
+
+/* Join Us Section */
+.join-us h2 {
+    font-weight: 300;
+    font-size: 30px;
+    color: #00b39b;
+    margin-bottom: 30px;
+}
+
+.btn-large {
+    background: #3d83df;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 15px 40px;
+    border-radius: 4px;
+    font-weight: 700;
+    display: inline-block;
+}
+
+/* Footer */
+.footer {
+    padding: 40px 0;
+    color: #ababab;
+    font-size: 13px;
+    margin-top: 80px;
+    text-align: center;
+}
+
+.footer hr {
+    border: none;
+    border-top: 1px solid #e0e0e0;
+    margin-bottom: 30px;
+}
+
+.footer a {
+    color: #3d83df;
+    text-decoration: none;
+}
